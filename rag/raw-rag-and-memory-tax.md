@@ -6,7 +6,7 @@
 
 **阅读约定**：论文数据按作者公开结果记录；医疗例子为虚构示例；医疗架构、研发优先级和扩展评价指标属于工程建议。尚未独立复现源码，也未在医疗语料上验证。
 
-关联笔记：Grep RAG 与传统向量 RAG（待归档为 `grep-rag-vs-traditional-rag.md`）。
+关联笔记：[Grep RAG 与传统向量 RAG](./grep-rag-vs-traditional-rag.md)。
 
 ## 1. 论文基本信息与研究问题
 
